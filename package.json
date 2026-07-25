@@ -15,14 +15,15 @@
   "type": "module",
   "main": "dist/replay.js",
   "scripts": {
-    "capture": "ts-node src/capture.ts",
-    "replay": "ts-node src/replay.ts",
-    "inspect": "ts-node src/inspect.ts",
+    "capture": "tsx src/capture.ts",
+    "replay": "tsx src/replay.ts",
+    "inspect": "tsx src/inspect.ts",
     "build": "tsc",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
     "typescript": "^7.0.2"
   }
 }
