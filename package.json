@@ -1,0 +1,28 @@
+{
+  "name": "telemetry-simulator",
+  "version": "1.0.0",
+  "description": "Capture and replay F1 UDP telemetry — develop without the game running.",
+  "homepage": "https://github.com/Wesleyxl/f1-udp-telemetry-simulator#readme",
+  "bugs": {
+    "url": "https://github.com/Wesleyxl/f1-udp-telemetry-simulator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wesleyxl/f1-udp-telemetry-simulator.git"
+  },
+  "license": "ISC",
+  "author": "Wesleyxl",
+  "type": "module",
+  "main": "dist/replay.js",
+  "scripts": {
+    "capture": "ts-node src/capture.ts",
+    "replay": "ts-node src/replay.ts",
+    "inspect": "ts-node src/inspect.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2"
+  }
+}

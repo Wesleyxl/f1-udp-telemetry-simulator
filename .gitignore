@@ -1,0 +1,35 @@
+# Dependências
+node_modules/
+
+# Build
+dist/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Ambiente / secrets
+.env
+.env.*
+!.env.example
+
+# Coverage / testes
+coverage/
+.nyc_output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (local)
+*.swp
+*.swo
+.idea/
+*.iml
+
+# Debug
+*.pid
+*.seed
+*.pid.lock

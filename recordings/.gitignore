@@ -1,0 +1,4 @@
+# Gravações reais são grandes — versionar só o diretório vazio.
+*.arec
+*.jsonl
+!.gitkeep
